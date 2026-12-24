@@ -1,0 +1,98 @@
+/* Restrained MDTOUCH visual system: space, typography, photography. */
+:root{--navy:#0d2b45;--navy-deep:#092435;--teal:#08777b;--aqua:#76d5d1;--paper:#fff;--cream:#f5f3ee;--ink:#263e47;--muted:#52636a;--line:#dce1de;--max:1180px}
+body{background:#fff;color:var(--ink);font-size:16px}
+.shell{width:min(calc(100% - 112px),var(--max))}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0a8589;outline-offset:4px}
+section[id]{scroll-margin-top:105px}
+.site-header{background:#fff;backdrop-filter:none;border-bottom:1px solid #e9ecea}
+.header-inner{min-height:86px;gap:30px}
+.brand{gap:11px;flex-shrink:0}
+.brand-logo{width:55px;height:46px}
+.brand-copy strong{font-size:19px;letter-spacing:.12em}
+.brand-copy small{color:#5d6c70;letter-spacing:.11em}
+.primary-nav{gap:25px}
+.primary-nav>a,.nav-dropdown-toggle{font-size:13px;color:var(--navy)}
+.primary-nav a.header-cta{background:#0b6e72;border-radius:2px;padding:13px 19px!important;color:#fff}
+.primary-nav a.header-cta:hover{background:#0d2b45}
+.nav-dropdown-menu{border-radius:0;box-shadow:0 12px 30px #0d2b4510}
+.eyebrow{letter-spacing:.13em;font-size:11px;color:var(--teal);font-weight:700}
+.calm-home h1,.calm-home h2,.calm-home h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--navy);font-weight:500;letter-spacing:-.04em}
+.calm-home h1{font-size:clamp(68px,6.7vw,100px);line-height:.84;margin:23px 0 27px}
+.calm-home h1 em{font-weight:500;color:#08777b}
+.calm-home h2{font-size:clamp(48px,5.1vw,74px);line-height:.98;margin:0 0 22px}
+.calm-home p:not(.eyebrow){font-size:15px;line-height:1.75;color:var(--muted)}
+.calm-hero{padding:50px 0 76px;background:white}
+.calm-hero-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:clamp(45px,6vw,100px);align-items:center}
+.calm-hero-copy{padding:20px 0}
+.calm-hero-copy>p:not(.eyebrow){max-width:390px;margin:0 0 27px;font-size:16px}
+.calm-hero-media{aspect-ratio:.96;overflow:hidden;background:#e6e7df}
+.calm-hero-media img{width:100%;height:100%;object-fit:cover;object-position:69% 50%}
+.calm-action{display:inline-flex;min-height:52px;align-items:center;gap:35px;padding:14px 20px;background:#0b6e72;color:#fff;font-size:13px;font-weight:600}
+.calm-action:hover{background:var(--navy)}
+.calm-action span{font-size:17px}
+.calm-treatments{background:#f5f3ee;padding:88px 0}
+.calm-treatment-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(45px,7vw,100px);align-items:center}
+.calm-treatment-picture{aspect-ratio:.9;overflow:hidden}
+.calm-treatment-picture img{width:100%;height:100%;object-fit:cover;object-position:62% center}
+.calm-treatment-copy>p{margin:0 0 26px;max-width:410px}
+.calm-treatment-list{border-top:1px solid #ccd3ca}
+.calm-treatment-list a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 0;border-bottom:1px solid #ccd3ca}
+.calm-treatment-list a:hover h3,.calm-treatment-list a:hover>span{color:var(--teal)}
+.calm-treatment-list h3{font-size:clamp(29px,3vw,40px);line-height:1.03;margin:0 0 5px}
+.calm-treatment-list p{margin:0;font-size:13px!important}
+.calm-treatment-list a>span,.calm-resource-links a>span{font-size:20px;flex-shrink:0;color:#08777b}
+.calm-doctor{padding:100px 0}
+.calm-doctor-grid{display:grid;grid-template-columns:1.05fr .7fr;gap:clamp(45px,9vw,140px);align-items:center}
+.calm-doctor-copy .eyebrow{margin-bottom:18px}
+.calm-doctor-copy h2{margin-bottom:14px}
+.calm-doctor-copy p:not(.eyebrow){max-width:480px;margin:0 0 25px}
+.calm-doctor-copy .calm-credentials{font-size:11px!important;font-weight:600;line-height:1.7;letter-spacing:.05em;color:#08777b!important}
+.calm-doctor-picture{aspect-ratio:.9;overflow:hidden;max-width:360px;justify-self:end;width:100%;background:#e0e0de}
+.calm-doctor-picture img{width:100%;height:100%;object-fit:cover;object-position:50% 26%}
+.calm-text-link{display:inline-flex;gap:20px;align-items:center;color:#08777b;border-bottom:1px solid #8ca8a6;font-weight:600;font-size:13px;padding-bottom:6px}
+.calm-resources{border-top:1px solid var(--line);padding:66px 0 78px;background:#fff}
+.calm-resource-grid{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:60px}
+.calm-resource-grid h2{font-size:clamp(45px,4vw,61px);margin-bottom:9px}
+.calm-resource-grid p{margin:0}
+.calm-resource-links{border-top:1px solid var(--line)}
+.calm-resource-links a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500;color:var(--navy)}
+.calm-resource-links a:hover{color:var(--teal)}
+.site-footer{padding:38px 0 24px;background:#f5f3ee;color:#52636a;border-top:1px solid #e0e1db}
+.calm-footer{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;padding-bottom:30px}
+.calm-footer-brand{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.calm-footer-brand img{width:58px;height:40px;object-fit:contain}
+.calm-footer-brand strong{font:600 19px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.12em;display:block}
+.calm-footer-brand small{display:block;font-size:8px;text-transform:uppercase;letter-spacing:.1em;margin-top:4px;color:#52636a}
+.calm-footer-links{display:flex;flex-wrap:wrap;gap:19px;align-items:center}
+.calm-footer-links a{font-size:12px;color:#334c56}
+.calm-footer-links a:hover{text-decoration:underline}
+.footer-bottom{padding:18px 0 0;border-color:#d9ddd6;color:#52636a;font-size:11px}
+.footer-bottom .designer-credit{color:#0d2b45;text-decoration:underline}
+.footer-bottom .designer-credit:hover{color:#08777b}
+.inner-page :is(.treatment-hero,.editorial-hero,.physician-page-hero,.contact-hero){background:#fff}
+.inner-page :is(.treatment-hero-grid,.editorial-hero-grid,.physician-page-grid,.contact-grid){min-height:0;gap:clamp(35px,6vw,82px);align-items:center;padding:55px 0 65px;grid-template-columns:1fr 1fr}
+.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy){padding:0}
+.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy) h1{font-size:clamp(52px,6vw,82px);font-weight:500;line-height:.99;letter-spacing:-.045em}
+.inner-page :is(.treatment-hero-media,.editorial-hero-media,.physician-page-photo,.contact-media){min-height:0;aspect-ratio:1.13;border:none}
+.inner-page .physician-page-photo{aspect-ratio:.92;max-width:420px;justify-self:end;width:100%}
+.inner-page :is(.treatment-section,.story-section,.image-story-split,.wellness-dual,.faq-page,.blog-featured,.page-content){padding:62px 0}
+.inner-page :is(.treatment-copy-grid,.story-grid,.faq-page-grid){grid-template-columns:.30fr 1.70fr;gap:55px}
+.inner-page :is(.section-number,.section-kicker){display:none}
+.inner-page :is(.treatment-alt,.story-alt,.soft-bg){background:#f5f3ee}
+.inner-page :is(.treatment-copy-grid,.story-grid) h2{font-weight:500}
+.inner-page :is(.benefit-grid>div,.info-pair>div,.wellness-panel,.blog-feature-card,.booking-card){border-radius:0;box-shadow:none}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero){background:#f5f3ee;color:var(--navy);padding:65px 0}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero) h1{font-weight:500;line-height:1.03;max-width:900px}
+.inner-page .blog-card-grid{gap:24px}
+.inner-page .blog-feature-card{border:0;border-bottom:1px solid var(--line);background:#fff}
+.inner-page .blog-card-content{padding:20px 0}
+.inner-page .blog-card-content h2{font-weight:500}
+.inner-page .booking-card{border:1px solid #d6ded8;border-radius:0;padding:35px}
+.availability-notice{margin:22px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.availability-notice p{font-size:14px;line-height:1.7;color:var(--muted);margin:9px 0 0}
+.inner-page .booking-page{background:#f5f3ee}
+@media(max-width:1050px){.shell{width:calc(100% - 64px)}.primary-nav{gap:17px}.header-inner{min-height:76px}}
+@media(max-width:980px){.primary-nav{background:#fff}.primary-nav>a,.nav-dropdown-toggle{font-size:14px}.calm-hero-grid{gap:38px}.calm-hero-media{aspect-ratio:.85}.calm-home h1{font-size:clamp(58px,8.5vw,90px)}.calm-treatment-grid{gap:40px}}
+@media(max-width:740px){.shell{width:calc(100% - 40px)}.header-inner{min-height:70px}.brand-logo{width:45px;height:40px}.brand-copy strong{font-size:17px}.calm-hero{padding:35px 0 40px}.calm-hero-grid,.calm-treatment-grid,.calm-doctor-grid,.calm-resource-grid{grid-template-columns:1fr;gap:26px}.calm-hero-copy{padding:0}.calm-home h1{font-size:clamp(63px,13vw,92px);margin:17px 0 18px}.calm-hero-copy>p:not(.eyebrow){font-size:15px;margin-bottom:20px}.calm-hero-media{aspect-ratio:1.25}.calm-hero-media img{object-position:65% 48%}.calm-action{min-height:46px;gap:20px;padding:12px 16px}.calm-treatments,.calm-doctor,.calm-resources{padding:50px 0}.calm-treatment-picture{order:2;aspect-ratio:1.5}.calm-home h2{font-size:clamp(44px,10vw,62px);margin-bottom:14px}.calm-treatment-copy>p{margin-bottom:20px}.calm-treatment-list a{padding:17px 0}.calm-treatment-list h3{font-size:31px}.calm-doctor-picture{justify-self:start;max-width:320px;aspect-ratio:1.05}.calm-doctor-copy p:not(.eyebrow){margin-bottom:18px}.calm-resources .calm-resource-grid{gap:22px}.site-footer{padding:30px 0 20px}.calm-footer{gap:24px;padding-bottom:22px}.calm-footer-links{gap:15px}.footer-bottom{gap:10px}.inner-page :is(.treatment-hero-grid,.editorial-hero-grid,.physician-page-grid,.contact-grid){grid-template-columns:1fr;gap:25px;padding:38px 0;width:calc(100% - 40px)}.inner-page :is(.treatment-hero-media,.editorial-hero-media,.physician-page-photo,.contact-media){height:auto;aspect-ratio:1.25}.inner-page .physician-page-photo{justify-self:start;max-width:340px}.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy) h1{font-size:clamp(48px,11vw,68px)}.inner-page :is(.treatment-section,.story-section,.image-story-split,.wellness-dual,.faq-page,.blog-featured,.page-content){padding:45px 0}.inner-page :is(.treatment-copy-grid,.story-grid,.faq-page-grid){grid-template-columns:1fr;gap:19px}.inner-page :is(.blog-hero,.page-hero,.resource-hero){padding:48px 0}.inner-page .booking-card{padding:24px 18px}}
+@media(max-width:370px){.shell{width:calc(100% - 30px)}.calm-home h1{font-size:55px}.calm-treatment-list h3{font-size:29px}.brand-copy strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
