@@ -1,0 +1,130 @@
+/* MDTOUCH signature visual system. No external media or interaction dependencies. */
+:root{--navy:#0d2b45;--navy-deep:#071c2a;--teal:#08777b;--aqua:#78d9d3;--cream:#f5f1e9;--paper:#fcfaf6;--line:#d8ddd7;--muted:#50636b;--gold:#bda27b;--max:1320px}
+body{background:var(--paper);font-size:16px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0f9d9d;outline-offset:5px}
+section[id]{scroll-margin-top:100px}
+.eyebrow{letter-spacing:.14em;font-size:11px;color:var(--teal);font-weight:700}
+.eyebrow-light{color:var(--aqua)}
+.site-header{background:rgba(252,250,246,.97);transition:background .25s,box-shadow .25s}
+.site-header.is-scrolled{box-shadow:0 2px 24px #071c2a0d}
+.header-inner{min-height:86px}
+.brand{flex-shrink:0;gap:11px}
+.brand-logo{width:59px;height:49px}
+.brand-copy strong{letter-spacing:.15em;font-size:19px}
+.brand-copy small{letter-spacing:.13em;color:#516466;font-size:7.5px}
+.primary-nav a,.nav-dropdown-toggle{font-size:12px}
+.primary-nav a.header-cta{background:#08777b;color:#fff;border-radius:0;padding:15px 19px!important}
+.primary-nav a.header-cta:hover{background:#0d2b45}
+.signature-hero{position:relative;isolation:isolate;min-height:min(700px,calc(100svh - 86px));background:#0b2233;color:#fff;overflow:hidden}
+.signature-hero-image,.signature-hero-shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.signature-hero-image{object-position:center 43%}
+.signature-hero-shade{z-index:-1;background:linear-gradient(90deg,#081e2efc 0%,#081e2ee8 25%,#081e2e9e 47%,#081e2e13 74%),linear-gradient(0deg,#081e2e99 0%,transparent 26%)}
+.signature-hero-inner{min-height:inherit;display:flex;flex-direction:column;justify-content:center;padding:76px 0 106px;position:relative}
+.signature-hero-copy{max-width:760px}
+.signature-hero .eyebrow{color:#b5e5e0;display:flex;gap:13px;align-items:center;margin:0 0 22px}
+.signature-hero .eyebrow:before{content:"";width:34px;height:1px;background:#c8b28e}
+.signature-hero h1{font-size:clamp(72px,8.1vw,127px);font-weight:500;line-height:.87;letter-spacing:-.055em;margin:0;color:#fff}
+.signature-hero h1 em{color:#b5e5e0;font-weight:500}
+.signature-hero-copy>p:not(.eyebrow){font-size:16px;line-height:1.7;color:#edf1ee;max-width:440px;margin:29px 0}
+.signature-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.signature-button{display:inline-flex;align-items:center;gap:31px;padding:16px 21px;background:#f7f3e9;color:#0d2b45;font-size:13px;font-weight:700;min-height:54px;transition:background .2s,transform .2s}
+.signature-button:hover{background:#b5e5e0;transform:translateY(-3px)}
+.signature-link{padding:12px 0;border-bottom:1px solid #ffffff80;font-weight:600;font-size:13px;color:#fff;display:inline-flex;gap:14px;align-items:center}
+.signature-link:hover{color:#b5e5e0}
+.signature-scroll{position:absolute;bottom:24px;left:0;display:flex;align-items:center;gap:10px;color:#edf5f3;font-size:11px;text-transform:uppercase;letter-spacing:.09em}
+.signature-scroll span{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;border:1px solid #ffffff70;font-size:18px}
+.lux-values{background:#fff;border-bottom:1px solid #e4e1db}
+.lux-values-grid>div{padding:23px 25px}
+.lux-values-grid>div:first-child{padding-left:0}
+.value-symbol{color:#08777b}
+.signature-intro{padding:98px 0;background:var(--paper)}
+.signature-intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,8vw,132px);align-items:center}
+.signature-home h2{font-size:clamp(54px,6.1vw,91px);line-height:.94;letter-spacing:-.045em;margin:16px 0 0;font-weight:500;color:var(--navy)}
+.signature-home h2 em{color:var(--teal);font-weight:500}
+.signature-intro-grid>div:last-child>p{font-size:17px;color:#435860;line-height:1.78;margin:0 0 18px;max-width:550px}
+.signature-intro .text-link,.lux-physician .text-link,.lux-life .text-link{display:inline-flex;padding-bottom:8px;border-bottom:1px solid #9ab4b4;margin-top:9px;font-size:13px}
+.signature-services{padding:86px 0 96px;background:#eae8df}
+.signature-section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:36px}
+.signature-section-head>p{max-width:345px;color:var(--muted);line-height:1.7;font-size:15px;margin:0}
+.signature-service-grid{display:grid;grid-template-columns:1.04fr .96fr;grid-template-rows:270px 270px;gap:16px}
+.signature-service{position:relative;isolation:isolate;overflow:hidden;min-height:200px;background:#112e3e;color:white;display:flex;align-items:flex-end}
+.signature-service-large{grid-row:span 2}
+.signature-service img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-2;transition:transform .7s cubic-bezier(.2,.65,.3,1)}
+.signature-service:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#051725f2, #05172557 47%,transparent 80%)}
+.signature-service:hover img{transform:scale(1.045)}
+.signature-service-copy{width:100%;position:relative;padding:28px 72px 29px 28px}
+.signature-service h3{font-size:clamp(36px,3.8vw,55px);line-height:.98;font-weight:500;margin:0 0 8px;letter-spacing:-.02em}
+.signature-service p{color:#e6ece9;font-size:14px;line-height:1.5;margin:0;max-width:320px}
+.signature-arrow{position:absolute;right:24px;bottom:28px;width:43px;height:43px;border-radius:50%;border:1px solid #ffffff80;display:grid;place-items:center;font-size:23px;transition:background .2s,color .2s}
+.signature-service:hover .signature-arrow{background:#f7f3e9;color:var(--navy)}
+.lux-physician{padding:104px 0;background:var(--paper)}
+.lux-physician-grid{grid-template-columns:.85fr 1.15fr;gap:clamp(50px,7vw,110px)}
+.lux-portrait{max-width:475px;aspect-ratio:.79;overflow:visible;border:1px solid #bcad92;padding:12px;background:transparent}
+.lux-portrait img{object-position:center 24%}
+.lux-physician-copy h2{margin-bottom:28px}
+.lux-doctor{border-top:1px solid #cbbd9f;border-bottom:1px solid #cbbd9f}
+.lux-doctor strong{font-size:36px}
+.signature-physician-note{font:italic 500 28px/1.25 "Cormorant Garamond",Georgia,serif!important;color:var(--navy)!important}
+.signature-journey{padding:90px 0 98px;background:#092333;color:#fff}
+.signature-journey .eyebrow{color:#b5e5e0}
+.signature-journey h2{color:#fff}
+.signature-journey h2 em{color:#b5e5e0}
+.signature-journey .signature-section-head>p{color:#c9dedf}
+.signature-journey-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,5vw,78px);align-items:center}
+.signature-journey-image{aspect-ratio:1.22;overflow:hidden}
+.signature-journey-image img{height:100%;width:100%;object-fit:cover}
+.signature-journey-steps{border-top:1px solid #53717a}
+.signature-journey-steps details{border-bottom:1px solid #53717a}
+.signature-journey-steps summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:38px 1fr 30px;align-items:center;padding:19px 0;gap:12px}
+.signature-journey-steps summary::-webkit-details-marker{display:none}
+.signature-journey-steps summary>span:first-child{color:#b5e5e0;font-size:11px;letter-spacing:.1em}
+.signature-journey-steps summary>strong{font:500 37px/1 "Cormorant Garamond",Georgia,serif}
+.step-mark{position:relative;width:24px;height:24px;border:1px solid #749297;border-radius:50%}
+.step-mark:before,.step-mark:after{content:"";position:absolute;top:50%;left:50%;width:10px;height:1px;background:#fff;transform:translate(-50%,-50%)}
+.step-mark:after{transform:translate(-50%,-50%) rotate(90deg)}
+details[open] .step-mark:after{transform:translate(-50%,-50%)}
+.signature-journey-steps details p{font-size:14px;line-height:1.7;color:#d0e5e5;margin:0 30px 19px 50px;max-width:420px}
+.signature-journey-link{display:inline-flex;gap:20px;margin-top:25px;font-weight:600;font-size:13px;color:#b5e5e0;border-bottom:1px solid #6f9297;padding-bottom:8px}
+.lux-life{background:#f0ece3;padding:96px 0}
+.lux-life-photo{aspect-ratio:1.15}
+.lux-life-photo img{object-position:center 32%}
+.lux-life-grid>div:first-child>p:not(.eyebrow){font-size:16px;line-height:1.75}
+.lux-resources{padding:88px 0;background:var(--paper)}
+.lux-article-list a:hover{background:#eaece5}
+.lux-article-list a{padding:25px 10px}
+.home-page .faq-home{padding:84px 0;background:#fff}
+.faq-question:hover{color:var(--teal)}
+.lux-final{background:#0d2b45}
+.site-footer{background:#071c2a}
+.footer-logo-wrap{width:105px;height:59px}
+.footer-bottom .designer-credit{color:#fff}
+.footer-bottom .designer-credit:hover{color:#b5e5e0}
+.inner-page :is(.treatment-hero,.editorial-hero,.physician-page-hero,.contact-hero){background:#eae8df}
+.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy) h1{font-weight:500;letter-spacing:-.05em}
+.inner-page :is(.treatment-hero-media,.editorial-hero-media,.physician-page-photo,.contact-media){border-left:1px solid #c8b898}
+.inner-page :is(.treatment-section,.story-section,.image-story-split,.wellness-dual,.faq-page,.blog-featured,.page-content){padding:78px 0}
+.inner-page .section-number{color:#08777b;font-size:clamp(32px,4vw,52px);font-weight:500}
+.inner-page :is(.treatment-copy-grid,.story-grid) h2{font-weight:500}
+.inner-page .treatment-alt,.inner-page .story-alt,.inner-page .soft-bg{background:#efede5}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero){background:#092333;color:#f8f4ea;padding:84px 0}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero) h1{color:#fff;font-weight:500;max-width:920px}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero) .eyebrow{color:#b5e5e0}
+.inner-page .blog-hero>div>p:last-child,.inner-page .resource-meta{color:#d0e5e5}
+.inner-page .blog-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
+.inner-page .blog-feature-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.2fr .8fr;align-items:stretch}
+.inner-page .blog-feature-card:first-child .blog-card-img{aspect-ratio:auto;min-height:320px}
+.inner-page .blog-feature-card:first-child .blog-card-content{display:flex;flex-direction:column;justify-content:center;padding:36px}
+.inner-page .blog-feature-card{border-radius:0}
+.inner-page .booking-card{border:1px solid #c8b898;border-radius:0;padding:42px}
+.availability-notice{padding:20px 0 22px;border-top:1px solid #c8b898;border-bottom:1px solid #c8b898;color:#163745;margin:24px 0}
+.availability-notice p{font-size:14px;line-height:1.7;margin:9px 0 0;color:#50636b}
+.inner-page .booking-card .btn{margin-top:6px}
+.inner-page .final-cta{background:#092333}
+.inner-page .final-cta h2{font-weight:500}
+.reveal-ready{opacity:0;transform:translateY(15px);transition:opacity .55s ease,transform .55s ease}
+.reveal-ready.revealed{opacity:1;transform:none}
+@media(min-width:981px){.signature-home .site-header{position:sticky}.signature-home .site-header:not(.is-scrolled){background:#fcfaf6}}
+@media(max-width:980px){.header-inner{min-height:72px}.signature-hero{min-height:650px}.signature-hero h1{font-size:clamp(77px,10vw,105px)}.signature-service-grid{grid-template-rows:235px 235px}.signature-service-copy{padding:22px 57px 22px 22px}.signature-arrow{right:15px;bottom:20px;width:36px;height:36px}.primary-nav a,.nav-dropdown-toggle{font-size:14px}.primary-nav{background:#fcfaf6}.signature-journey-steps summary>strong{font-size:32px}}
+@media(max-width:740px){.brand-logo{width:49px;height:44px}.brand-copy strong{font-size:17px}.signature-hero{min-height:665px}.signature-hero-image{object-position:68% top;height:55%;width:100%;object-fit:cover}.signature-hero-shade{background:linear-gradient(0deg,#081e2e 0%,#081e2e 42%,#081e2ee6 53%,#081e2e25 79%,#081e2e10 100%)}.signature-hero-inner{justify-content:end;padding:245px 0 73px}.signature-hero h1{font-size:clamp(62px,13vw,85px);line-height:.91}.hero-break{display:none}.signature-hero .eyebrow{font-size:10px;margin:0 0 15px}.signature-hero-copy>p:not(.eyebrow){font-size:14px;line-height:1.65;margin:19px 0 22px}.signature-actions{gap:12px 18px}.signature-button{min-height:46px;padding:13px 15px;gap:15px;font-size:12px}.signature-link{font-size:12px}.signature-scroll{bottom:18px}.lux-values-grid>div,.lux-values-grid>div:first-child{padding:16px 0}.signature-intro,.signature-services,.lux-physician,.signature-journey,.lux-life,.lux-resources,.home-page .faq-home{padding:59px 0}.signature-intro-grid,.signature-journey-grid,.lux-physician-grid{grid-template-columns:1fr;gap:27px}.signature-home h2{font-size:clamp(47px,11vw,65px)}.signature-intro-grid>div:last-child>p{font-size:15px;line-height:1.7}.signature-section-head{display:block;margin-bottom:24px}.signature-section-head>p{margin:16px 0 0}.signature-service-grid{grid-template-columns:1fr;grid-template-rows:none;gap:12px}.signature-service,.signature-service-large{grid-row:auto;min-height:255px}.signature-service h3{font-size:37px}.signature-service-copy{padding:21px 58px 21px 19px}.signature-service p{font-size:13px}.lux-portrait{aspect-ratio:.9;max-width:420px;padding:8px}.signature-journey-image{aspect-ratio:1.5}.signature-journey-steps summary{padding:17px 0}.signature-journey-steps summary>strong{font-size:32px}.signature-journey-steps details p{margin-left:50px}.lux-life-photo{aspect-ratio:1.3}.inner-page :is(.treatment-section,.story-section,.image-story-split,.wellness-dual,.faq-page,.blog-featured,.page-content){padding:55px 0}.inner-page :is(.blog-hero,.page-hero,.resource-hero){padding:55px 0}.inner-page .blog-card-grid{grid-template-columns:1fr}.inner-page .blog-feature-card:first-child{display:block}.inner-page .blog-feature-card:first-child .blog-card-img{min-height:0;aspect-ratio:1.5}.inner-page .blog-feature-card:first-child .blog-card-content{padding:26px}.inner-page .booking-card{padding:26px 19px}}
+@media(max-width:370px){.signature-hero h1{font-size:59px}.signature-hero-inner{padding-top:210px}.signature-hero{min-height:640px}.signature-button{gap:8px}}
+@media(prefers-reduced-motion:reduce){.reveal-ready{opacity:1!important;transform:none!important}.signature-service img{transform:none!important}}
