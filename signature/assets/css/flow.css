@@ -55,3 +55,5 @@
 .inner-page :is(.treatment-hero,.editorial-hero,.physician-page-hero,.contact-hero,.treatment-alt,.story-alt,.soft-bg,.blog-hero,.page-hero,.resource-hero){background:#f8f6f1}
 .atelier-card-body{padding-top:19px}
 @media(max-width:740px){.atelier-card-body{padding-top:14px}.atelier-physician-copy,.atelier-resource-copy{margin-top:0}}
+
+.atelier-home .atelier-hero-copy p.atelier-lead{color:#e6edeb}
