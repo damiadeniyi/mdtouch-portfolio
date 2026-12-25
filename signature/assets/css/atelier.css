@@ -1,0 +1,123 @@
+/* MDTOUCH: contemporary editorial, built around clinical credibility and restraint. */
+:root{--navy:#0d2b45;--navy-deep:#0a2538;--teal:#086e72;--aqua:#9bd8d3;--paper:#fff;--cream:#f5f1ea;--ink:#253b43;--muted:#52676b;--line:#d8dedb;--max:1250px}
+body{background:#fff;color:var(--ink);font-size:16px}
+.shell{width:min(calc(100% - 112px),var(--max));margin:0 auto}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0a8589;outline-offset:5px}
+section[id]{scroll-margin-top:106px}
+.site-header{background:#fff;backdrop-filter:none;border-bottom:1px solid #e8e9e6}
+.header-inner{min-height:88px;gap:30px}
+.brand{gap:12px;flex-shrink:0}
+.brand-logo{width:59px;height:46px}
+.brand-copy strong{color:#0d2b45;font-size:20px;letter-spacing:.11em}
+.brand-copy small{color:#596e74;font-size:8px;letter-spacing:.11em}
+.primary-nav{gap:28px}
+.primary-nav>a,.nav-dropdown-toggle{font-size:13px;color:#163948;font-weight:500}
+.primary-nav a.header-cta{background:#086e72;border-radius:2px;padding:15px 23px!important;color:#fff;font-weight:600}
+.primary-nav a.header-cta:hover{background:#0d2b45}
+.nav-dropdown-menu{border-radius:0;box-shadow:0 12px 28px #0d2b4512;padding:8px}
+.nav-dropdown-menu a{padding:13px 15px;border-radius:0}
+.eyebrow{letter-spacing:.12em;font-size:11px;font-weight:700;color:#086e72}
+.atelier-home h1,.atelier-home h2,.atelier-home h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.036em;color:var(--navy);margin:0}
+.atelier-home h2{font-size:clamp(51px,5.3vw,78px);line-height:.96}
+.atelier-home h2 em{font-weight:500;color:#087477}
+.atelier-home p:not(.eyebrow){color:var(--muted);line-height:1.75;font-size:15px}
+.atelier-hero{display:grid;grid-template-columns:minmax(0,43%) minmax(0,57%);background:#0a2538;min-height:clamp(530px,47vw,690px);max-width:1700px;margin:auto}
+.atelier-hero-copy{align-self:center;padding:79px clamp(35px,4.4vw,68px) 78px max(56px,calc((100vw - 1250px)/2))}
+.atelier-hero-copy .eyebrow{color:#b6dedb;margin:0 0 27px}
+.atelier-home .atelier-hero h1{color:white;font-size:clamp(63px,6.1vw,95px);line-height:.86;letter-spacing:-.047em;margin:0 0 28px}
+.atelier-hero h1 em{font-weight:500;color:#a7d9d5}
+.atelier-hero-copy .atelier-lead{font-size:16px;line-height:1.72;color:#e2ebeb;max-width:400px;margin:0 0 28px}
+.atelier-primary-btn{display:inline-flex;align-items:center;gap:36px;background:#f8f4ec;color:#0d2b45;min-height:53px;padding:15px 20px;font-size:13px;font-weight:600;transition:background .2s}
+.atelier-primary-btn:hover{background:#a7d9d5}
+.atelier-primary-btn span{font-size:17px;line-height:1}
+.atelier-hero-media{min-width:0;position:relative;overflow:hidden}
+.atelier-hero-media img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:58% center}
+.atelier-treatments{padding:97px 0 105px;background:#fff}
+.atelier-section-heading{display:flex;align-items:end;justify-content:space-between;gap:50px;margin:0 0 43px}
+.atelier-section-heading>p{max-width:340px;margin:0 0 4px}
+.atelier-treatment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:27px}
+.atelier-treatment{display:flex;flex-direction:column;min-width:0}
+.atelier-card-img{aspect-ratio:1.36;overflow:hidden;background:#e6e9e5}
+.atelier-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.6,.3,1)}
+.atelier-treatment:hover img{transform:scale(1.035)}
+.atelier-card-body{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;border-bottom:1px solid var(--line);padding:24px 1px 25px}
+.atelier-card-body h3{font-size:clamp(29px,2.6vw,40px);line-height:1.02;margin:0 0 10px}
+.atelier-card-body p{font-size:13px!important;margin:0;line-height:1.6!important}
+.atelier-arrow{display:grid;place-items:center;width:37px;height:37px;flex:none;border:1px solid #c9d8d3;border-radius:50%;font-size:18px;color:#087477;transition:background .2s,color .2s}
+.atelier-treatment:hover .atelier-arrow{background:#0d2b45;color:#fff}
+.atelier-physician{padding:90px 0;background:#f2efe8}
+.atelier-physician-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(56px,10vw,142px);align-items:center}
+.atelier-portrait{width:100%;max-width:420px;aspect-ratio:.83;overflow:hidden;justify-self:center;background:#dddcd8;position:relative}
+.atelier-portrait img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.atelier-physician-copy{max-width:560px}
+.atelier-physician-copy .eyebrow{margin:0 0 19px}
+.atelier-physician-copy h2{font-size:clamp(62px,6.8vw,101px);line-height:.89;margin-bottom:22px}
+.atelier-physician-copy .atelier-credentials{font-size:11px!important;font-weight:600;letter-spacing:.04em;color:#087477!important;line-height:1.65!important;padding:15px 0;margin:0 0 20px;border-top:1px solid #cfd5cd;border-bottom:1px solid #cfd5cd}
+.atelier-physician-copy>p:not(.eyebrow):not(.atelier-credentials){margin:0 0 25px;font-size:16px}
+.atelier-text-link{display:inline-flex;align-items:center;gap:22px;color:#086e72;border-bottom:1px solid #90b5b1;font-weight:600;font-size:13px;padding:0 0 7px}
+.atelier-text-link:hover{color:#0d2b45;border-color:#0d2b45}
+.atelier-text-link span{font-size:17px;line-height:1}
+.atelier-journey{padding:92px 0;background:#fff}
+.atelier-journey-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(50px,8vw,105px)}
+.atelier-journey-copy h2{max-width:380px;margin:0 0 19px}
+.atelier-journey-copy p{max-width:355px;margin:0 0 24px}
+.atelier-journey-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);counter-reset:journey}
+.atelier-journey-list li{counter-increment:journey;position:relative;padding:19px 0 18px 45px;border-bottom:1px solid var(--line)}
+.atelier-journey-list li:before{content:"0" counter(journey);position:absolute;left:0;top:24px;color:#087477;font-size:11px;letter-spacing:.1em}
+.atelier-journey-list h3{font-size:32px;line-height:1.05;margin:0 0 6px}
+.atelier-journey-list p{margin:0;font-size:13px!important}
+.atelier-resources{background:#0a2538}
+.atelier-resource-grid{display:grid;grid-template-columns:.95fr 1.05fr;min-height:450px;align-items:stretch}
+.atelier-resource-media{position:relative;overflow:hidden;margin-left:calc((min(100vw - 112px,1250px) - 100vw)/2)}
+.atelier-resource-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 31%}
+.atelier-resource-copy{display:flex;flex-direction:column;justify-content:center;padding:65px 0 65px clamp(45px,6vw,92px)}
+.atelier-resource-copy h2{color:#f7f4ed;line-height:.94;margin-bottom:21px}
+.atelier-resource-copy h2 em{color:#a7d9d5}
+.atelier-resource-copy p{color:#d3e3e3!important;max-width:390px;margin:0 0 25px}
+.atelier-resource-links{border-top:1px solid #527078;max-width:430px}
+.atelier-resource-links a{display:flex;justify-content:space-between;gap:22px;align-items:center;color:#f7f4ed;border-bottom:1px solid #527078;padding:16px 0;font-size:14px;font-weight:500}
+.atelier-resource-links a:hover{color:#a7d9d5}
+.atelier-resource-links a span{font-size:19px;color:#a7d9d5}
+.atelier-footer{background:#f5f2ec;color:#52676b;padding:45px 0 22px;border-top:1px solid #e2e5de}
+.atelier-footer-grid{display:grid;grid-template-columns:1.4fr .7fr .8fr;align-items:start;gap:38px;padding-bottom:34px}
+.atelier-footer-brand{display:flex;gap:12px;align-items:center;color:#0d2b45}
+.atelier-footer-brand img{width:64px;height:44px;object-fit:contain}
+.atelier-footer-brand strong{font:600 20px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.11em;display:block}
+.atelier-footer-brand small{display:block;font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:#52676b;margin-top:5px}
+.atelier-footer-nav{display:flex;gap:13px 23px;flex-wrap:wrap;padding-top:9px}
+.atelier-footer-nav a{font-size:13px;color:#30474e}
+.atelier-footer-nav a:hover{color:#086e72;text-decoration:underline}
+.footer-bottom{border-color:#d8ddd6;color:#52676b;font-size:11px;padding-top:18px}
+.footer-bottom .designer-credit{color:#0d2b45;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.footer-bottom .designer-credit:hover{color:#087477}
+.footer-status{margin-left:6px}
+.inner-page :is(.treatment-hero,.editorial-hero,.physician-page-hero,.contact-hero){background:#f5f1ea}
+.inner-page :is(.treatment-hero-grid,.editorial-hero-grid,.physician-page-grid,.contact-grid){min-height:0;grid-template-columns:.92fr 1.08fr;gap:clamp(35px,6vw,82px);align-items:center;padding:58px 0 64px}
+.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy){padding:0}
+.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy) h1{font-size:clamp(55px,6.2vw,86px);font-weight:500;line-height:.97;letter-spacing:-.045em}
+.inner-page :is(.treatment-hero-media,.editorial-hero-media,.physician-page-photo,.contact-media){min-height:0;aspect-ratio:1.12}
+.inner-page .physician-page-photo{aspect-ratio:.86;width:100%;max-width:420px;justify-self:center}
+.inner-page :is(.treatment-section,.story-section,.image-story-split,.wellness-dual,.faq-page,.blog-featured,.page-content){padding:68px 0}
+.inner-page :is(.treatment-copy-grid,.story-grid,.faq-page-grid){grid-template-columns:.32fr 1.68fr;gap:50px}
+.inner-page :is(.section-number,.section-kicker){display:none}
+.inner-page :is(.treatment-alt,.story-alt,.soft-bg){background:#f5f2ec}
+.inner-page :is(.treatment-copy-grid,.story-grid) h2{font-weight:500}
+.inner-page :is(.benefit-grid>div,.info-pair>div,.wellness-panel,.blog-feature-card,.booking-card){border-radius:0;box-shadow:none}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero){background:#0a2538;color:#f8f4ec;padding:75px 0}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero) h1{color:#fff;font-weight:500;max-width:900px;line-height:.99}
+.inner-page :is(.blog-hero,.page-hero,.resource-hero) .eyebrow{color:#a7d9d5}
+.inner-page .blog-hero>div>p:last-child,.inner-page .resource-meta{color:#d3e3e3}
+.inner-page .blog-card-grid{gap:25px}
+.inner-page .blog-feature-card{border:0;border-bottom:1px solid var(--line)}
+.inner-page .blog-card-content{padding:22px 0}
+.inner-page .blog-card-content h2{font-weight:500}
+.inner-page .booking-card{border:1px solid #d6ded8;border-radius:0;padding:37px}
+.availability-notice{margin:22px 0;padding:19px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.availability-notice p{font-size:14px;line-height:1.7;color:#52676b;margin:9px 0 0}
+.inner-page .booking-page{background:#f5f2ec}
+@media(min-width:1701px){.atelier-hero-copy{padding-left:225px}}
+@media(max-width:1120px){.shell{width:calc(100% - 64px)}.primary-nav{gap:18px}.atelier-hero-copy{padding:62px 28px 62px 32px}.atelier-home .atelier-hero h1{font-size:clamp(58px,6.2vw,79px)}.atelier-resource-media{margin-left:-32px}.atelier-card-body{gap:8px}.atelier-arrow{width:32px;height:32px}.atelier-physician-grid{gap:65px}}
+@media(max-width:980px){.header-inner{min-height:73px}.primary-nav{background:#fff}.primary-nav>a,.nav-dropdown-toggle{font-size:14px}.atelier-hero{grid-template-columns:45% 55%}.atelier-hero-copy{padding:56px 22px 56px 32px}.atelier-home .atelier-hero h1{font-size:clamp(52px,6.4vw,72px)}.atelier-desktop-break{display:none}.atelier-treatment-grid{gap:18px}.atelier-card-body h3{font-size:31px}.atelier-card-body p{font-size:12px!important}.atelier-physician-grid{gap:46px}.atelier-resource-copy{padding-left:40px}.atelier-footer-grid{grid-template-columns:1.1fr .9fr .9fr;gap:25px}}
+@media(max-width:740px){.shell{width:calc(100% - 40px)}.header-inner{min-height:70px}.brand-logo{width:48px;height:40px}.brand-copy strong{font-size:17px}.atelier-hero{display:flex;flex-direction:column;min-height:0}.atelier-hero-copy{padding:42px 20px 40px}.atelier-hero-copy .eyebrow{margin-bottom:18px}.atelier-home .atelier-hero h1{font-size:clamp(65px,12.5vw,90px);line-height:.9;margin-bottom:21px}.atelier-hero-copy .atelier-lead{font-size:15px;margin-bottom:23px}.atelier-hero-media{aspect-ratio:1.32}.atelier-hero-media img{object-position:center 45%}.atelier-primary-btn{min-height:47px;gap:24px;padding:12px 15px}.atelier-home h2{font-size:clamp(48px,10.8vw,69px)}.atelier-treatments,.atelier-physician,.atelier-journey{padding:58px 0}.atelier-section-heading{display:block;margin:0 0 25px}.atelier-section-heading>p{margin:15px 0 0}.atelier-treatment-grid{grid-template-columns:1fr;gap:28px}.atelier-card-img{aspect-ratio:1.62}.atelier-card-body{padding:18px 0 19px}.atelier-card-body h3{font-size:34px;margin-bottom:5px}.atelier-card-body p{font-size:13px!important}.atelier-arrow{width:36px;height:36px}.atelier-physician-grid,.atelier-journey-grid,.atelier-resource-grid{grid-template-columns:1fr;gap:28px}.atelier-portrait{max-width:350px;aspect-ratio:.96;justify-self:start}.atelier-physician-copy h2{font-size:clamp(59px,12vw,84px)}.atelier-physician-copy h2 br{display:none}.atelier-physician-copy .atelier-credentials{margin-bottom:17px}.atelier-physician-copy>p:not(.eyebrow):not(.atelier-credentials){font-size:15px}.atelier-journey-list li{padding:16px 0 15px 35px}.atelier-journey-list li:before{top:20px}.atelier-resource-grid{width:100%;gap:0;min-height:0}.atelier-resource-media{margin:0;aspect-ratio:1.35}.atelier-resource-copy{padding:42px 20px 48px}.atelier-footer{padding:33px 0 20px}.atelier-footer-grid{grid-template-columns:1fr;gap:16px;padding-bottom:23px}.atelier-footer-nav{padding-top:0;gap:12px 20px}.footer-bottom{gap:10px}.footer-status{display:block;margin:4px 0 0}.inner-page :is(.treatment-hero-grid,.editorial-hero-grid,.physician-page-grid,.contact-grid){grid-template-columns:1fr;gap:25px;padding:39px 0 46px;width:calc(100% - 40px)}.inner-page :is(.treatment-hero-media,.editorial-hero-media,.physician-page-photo,.contact-media){height:auto;aspect-ratio:1.22}.inner-page .physician-page-photo{max-width:340px;justify-self:start}.inner-page :is(.treatment-hero-copy,.editorial-hero-copy,.physician-page-copy,.contact-copy) h1{font-size:clamp(48px,11vw,68px)}.inner-page :is(.treatment-section,.story-section,.image-story-split,.wellness-dual,.faq-page,.blog-featured,.page-content){padding:49px 0}.inner-page :is(.treatment-copy-grid,.story-grid,.faq-page-grid){grid-template-columns:1fr;gap:19px}.inner-page :is(.blog-hero,.page-hero,.resource-hero){padding:52px 0}.inner-page .booking-card{padding:24px 18px}}
+@media(max-width:370px){.shell{width:calc(100% - 30px)}.atelier-hero-copy{padding-left:15px;padding-right:15px}.atelier-home .atelier-hero h1{font-size:57px}.atelier-card-body h3{font-size:29px}.brand-copy strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
